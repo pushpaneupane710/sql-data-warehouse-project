@@ -1,5 +1,14 @@
--- Stored Procedure
+-- execute the stored procedure, in our implementation it only truncates and
+-- prepares the six Bronze tables. 
 
+-- The CSV imports must still be executed separately using LOAD DATA LOCAL INFILE.
+
+-- RUN by using command :
+CALL bronze.load_bronze();
+-------------------------------------------
+
+
+-- Stored Procedure
 
 /*
 ===============================================================================
@@ -307,4 +316,13 @@ SELECT * FROM bronze.crm_cust_info;
 -- Count the rows inside this table
 SELECT COUNT(*) as total_records FROM bronze.crm_cust_info;
 -- --------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
 
